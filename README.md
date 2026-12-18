@@ -147,7 +147,9 @@
 
 <div align="center">
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Fajar1180&theme=tokyo-night&hide_border=true&area=true&area_color=00FF7F&point=00FF7F&line=00FF7F&bg_color=1a1a2e&color=E0E0E0)
+![GitHub Contributions](https://contrib.rocks/graph?area=true&max=10&theme=dark&user=Fajar1180)
+
+> *Contributions graph — realtime dari GitHub API*
 
 </div>
 
